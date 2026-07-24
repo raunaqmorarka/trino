@@ -166,6 +166,11 @@
 
         <dependency>
             <groupId>io.airlift</groupId>
+            <artifactId>vthreadtime</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>io.airlift</groupId>
             <artifactId>zest</artifactId>
         </dependency>
 
